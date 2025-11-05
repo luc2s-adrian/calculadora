@@ -24,19 +24,21 @@ void main() {
     print(primeiroNumero * segundoNumero);
   }
 
-  if (operacao == "+") {
+  switch(operacao){
+    case "+":
     soma();
-  } else {
-    if (operacao == "-") {
-      subtracao();
-    } else {
-      if (operacao == "/") {
-        divisao();
-      } else {
-        if (operacao == "*") {
-          multiplicacao();
-        }
-      }
-    }
+
+    case "-":
+    subtracao();
+
+    case "/":
+    divisao();
+
+    case "*":
+    multiplicacao();
+    break;
   }
+
 }
+
+  
